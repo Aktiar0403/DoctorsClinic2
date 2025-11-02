@@ -1,0 +1,1 @@
+export default function AssistantDashboard(){return (<div><h1 className='text-2xl font-bold mb-4'>Assistant Dashboard</h1></div>)}

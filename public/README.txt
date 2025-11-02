@@ -1,0 +1,1 @@
+Add logo.png, default-avatar.png, placeholder-cert.png, clinic-placeholder.png, favicon.ico here.
